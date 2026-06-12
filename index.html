@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Space Impact Reboot</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="hud-panel">
+      <div>
+        <p class="eyebrow">Retro remake</p>
+        <h1>Space Impact Reboot</h1>
+        <p class="subtitle">
+          Arrow keys or <span class="key">WASD</span> to move,
+          <span class="key">Space</span> to fire,
+          <span class="key">P</span> to pause,
+          <span class="key">R</span> to restart.
+        </p>
+      </div>
+      <div class="status-row">
+        <div class="status-card">
+          <span class="label">Goal</span>
+          <strong>Clear the waves and destroy the boss.</strong>
+        </div>
+        <div class="status-card">
+          <span class="label">Upgrade</span>
+          <strong>Collect blue cores for stronger shots.</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="game-frame">
+      <canvas id="game" width="960" height="540" aria-label="Space shooter game"></canvas>
+      <div class="overlay" id="overlay">
+        <div class="overlay-card">
+          <p class="eyebrow">Press start</p>
+          <h2 id="overlay-title">Space Impact Reboot</h2>
+          <p id="overlay-text">
+            A browser remake inspired by the classic Nokia shooter, with cleaner visuals and a boss battle.
+          </p>
+          <button id="start-button" type="button">Start mission</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="./game.js"></script>
+</body>
+</html>
